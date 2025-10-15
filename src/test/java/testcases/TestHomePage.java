@@ -20,12 +20,9 @@ public class TestHomePage extends DriverSetup {
         homePage.loadHomePage();
     }
 
-    @Test(priority = 0, description = "Click on Login Button")
-    public void testLoginButton() {
 
 
 
-    }
 
 
 

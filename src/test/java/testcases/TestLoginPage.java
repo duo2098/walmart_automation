@@ -26,7 +26,7 @@ public class TestLoginPage extends DriverSetup {
 
     }
 
-    @Test (priority = 2, description = "Login with unregistered Email")
+    @Test (priority = 2, description = "Verify “Pickup or Delivery” dropdown works")
     public void testLoginWithUnregisteredEmail(){
 
     }
