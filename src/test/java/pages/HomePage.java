@@ -7,8 +7,7 @@ public class HomePage extends BasePage {
 
 
 
-
-//    public String title = "";
+    public String title = "";
 
     public void loadHomePage(){
         loadAPage(url);
